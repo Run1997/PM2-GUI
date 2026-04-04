@@ -1,8 +1,10 @@
 # PM2 GUI
 
+[简体中文说明](README.zh-CN.md)
+
 `PM2 GUI` is a native macOS app for managing local PM2 processes with a desktop UI and a lightweight menu bar companion.
 
-The project is aimed at developers who already use `pm2` locally and want a faster way to inspect processes, read logs, and run common actions without living in the terminal.
+It is aimed at developers who already use `pm2` locally and want a faster way to inspect processes, read logs, and run common actions without living in the terminal.
 
 ## Features
 
@@ -16,7 +18,25 @@ The project is aimed at developers who already use `pm2` locally and want a fast
 - Menu bar access for quick process checks and actions
 - Chinese / English UI switching
 
-## Example: Start `gitnexus mcp`
+## Screenshots
+
+### Processes
+
+![Processes](scripts/img/%E8%BF%9B%E7%A8%8B%E7%95%8C%E9%9D%A2.png)
+
+### Logs
+
+![Logs](scripts/img/%E6%97%A5%E5%BF%97%E7%95%8C%E9%9D%A2.png)
+
+### Settings
+
+![Settings](scripts/img/%E8%AE%BE%E7%BD%AE%E7%95%8C%E9%9D%A2.png)
+
+### Menu Bar
+
+![Menu Bar](scripts/img/%E8%8F%9C%E5%8D%95%E6%A0%8F%E5%BC%B9%E7%AA%97.png)
+
+## Example: Start a Command With `interpreter none`
 
 To reproduce a command like:
 
@@ -30,6 +50,21 @@ In the app's `Start New App` dialog, fill:
 - `Script or executable path`: absolute path to `gitnexus`
 - `Interpreter`: `none`
 - `Arguments`: `mcp`
+
+## Common Example: Start a Node Service
+
+For a common PM2 workflow like:
+
+```bash
+pm2 start /Users/you/project/server.js --name api -- --port 3000
+```
+
+In the app's `Start New App` dialog, fill:
+
+- `Name`: `api`
+- `Script or executable path`: `/Users/you/project/server.js`
+- `Interpreter`: leave blank
+- `Arguments`: `--port 3000`
 
 ## Requirements
 
